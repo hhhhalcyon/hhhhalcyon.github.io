@@ -1,18 +1,5 @@
 ## 欢迎光临寒舍
 
-<section class="guisheng-feature" aria-labelledby="guisheng-feature-title">
-<div class="guisheng-feature__eyebrow">归声项目组 · 活动纪实</div>
-<h2 id="guisheng-feature-title">2026—2027 秋冬归声书信交流活动</h2>
-<a class="guisheng-feature__preview" href="guisheng/" aria-label="查看归声书信交流活动纪实专栏">
-<img src="guisheng/images/2026-2027-autumn-winter-letter-exchange-checkin-v2.jpg" alt="求是学院活动纪实签到表：浙江大学与青海省黄南州民族高级中学“归声”书信交流公益项目">
-</a>
-<p class="guisheng-feature__caption">纸质签到表原始照片</p>
-<div class="guisheng-feature__actions">
-<a class="guisheng-button" href="guisheng/images/2026-2027-autumn-winter-letter-exchange-checkin-v2.jpg" download="26-27秋冬归声书信交流活动活动记实纸质签到表.jpg">下载原图</a>
-<a class="guisheng-button guisheng-button--secondary" href="guisheng/">进入活动专栏</a>
-</div>
-</section>
-
 !!! info "公告"
 
     持续施工中👨‍💻……
@@ -59,7 +46,6 @@ setInterval(()=>{
 
 ## 最近更新
 
-- [归声书信交流活动纪实：2026—2027 秋冬纸质签到表](guisheng/)
 - [南洋寻踪：郁达夫之死](https://hhhhalcyon.github.io/article/2026/10)
 - [再见《南方周末》｜1984年，他们要去创造一个时代](https://hhhhalcyon.github.io/article/2023/02)
 - [「20代最重要的事之一是隔绝噪音。」](https://hhhhalcyon.github.io/article/2026/09)
